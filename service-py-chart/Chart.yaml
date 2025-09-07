@@ -1,0 +1,6 @@
+apiVersion: v2
+name: service-py
+description: Helm chart for Service Py FastAPI
+version: 0.1.0
+appVersion: "1.0"
+
